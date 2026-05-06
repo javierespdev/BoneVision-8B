@@ -1,0 +1,24 @@
+# Data images (download from BTXRD)
+data/images/
+
+# Model weights (hosted on HuggingFace Hub)
+*.safetensors
+*.bin
+*.pth
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Secrets
+.env
