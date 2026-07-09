@@ -6,7 +6,9 @@ Built by fine-tuning [InternVL3.5-8B](https://huggingface.co/OpenGVLab/InternVL3
 
 **Model on HuggingFace**: [javierespdev/BoneVision-8B](https://huggingface.co/javierespdev/BoneVision-8B)
 
----
+<p align="center">
+  <img src="assets/demo.gif" alt="BoneVision-8B demo" width="900">
+</p>
 
 ## What it does
 
@@ -21,8 +23,6 @@ periosteal reaction and possible Codman triangle.
 ```
 
 The model chooses among 7 clinically confirmed classes: osteochondroma, multiple osteochondromas, giant cell tumor, synovial osteochondroma, osteofibroma, simple bone cyst, and osteosarcoma.
-
----
 
 ## Results
 
@@ -45,8 +45,6 @@ Per-class F1:
 | Osteofibroma | 0.67 | 0.80 | 0.73 |
 | Simple bone cyst | 0.50 | 0.45 | 0.47 |
 
----
-
 ## Architecture
 
 | Component | Details |
@@ -57,8 +55,6 @@ Per-class F1:
 | Trainable params | ~83M / ~8B total (~1%) |
 | Precision | bfloat16 |
 | Hardware | NVIDIA A100 40GB · ~4 h |
-
----
 
 ## Repository structure
 
@@ -86,8 +82,6 @@ experiments/
 └── attention/                # Attention map examples
 ```
 
----
-
 ## Quickstart
 
 **Install dependencies** ([uv](https://docs.astral.sh/uv/) required):
@@ -110,15 +104,11 @@ uv run scripts/evaluate.py
 uv run app.py
 ```
 
----
-
 ## Data
 
 Images come from the [BTXRD dataset](https://www.nature.com/articles/s41597-024-04311-y) (Yao et al., Scientific Data 2025) and are not redistributed here — see [`data/images/README.md`](data/images/README.md) for download instructions.
 
 Radiological findings in the JSONL files were generated synthetically using GPT-4o Batch API conditioned on confirmed diagnoses and clinical metadata. No real radiologist reports are available in BTXRD.
-
----
 
 ## Citation
 
@@ -137,8 +127,6 @@ Radiological findings in the JSONL files were generated synthetically using GPT-
   year={2025}
 }
 ```
-
----
 
 ## License
 
